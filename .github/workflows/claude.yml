@@ -29,6 +29,8 @@ jobs:
       pull-requests: write
       issues: write
       id-token: write
+      checks: read
+      statuses: read
     uses: MatterAds/.github/.github/workflows/claude-review.yml@main
     secrets: inherit
 
